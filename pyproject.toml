@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pysolark"
-version = "0.2.2"
-description = "Python client for the Sol-Ark Cloud API"
+version = "0.2.3"
+description = "Python client for the Sol-Ark Cloud API (abandoned; author migrated to Solar Assistant)"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -14,7 +14,7 @@ authors = [
 ]
 keywords = ["solark", "solar", "energy", "battery", "inverter", "api"]
 classifiers = [
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 7 - Inactive",
   "Intended Audience :: Developers",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",

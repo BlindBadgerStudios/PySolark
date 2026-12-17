@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.3 - 2026-12-17
+
+Final release. The project has been abandoned: it should still work, but development has stopped because
+the primary author no longer uses it, having migrated to Solar Assistant.
+
+### Changed
+- README now carries the abandonment notice (merged in #2).
+- PyPI classifier changed from `Development Status :: 3 - Alpha` to `Development Status :: 7 - Inactive`.
+- Package description notes that the project is abandoned.
+
 ## 0.2.2 - unreleased
 
 ### Fixed
